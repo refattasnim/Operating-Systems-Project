@@ -1,0 +1,26 @@
+
+================================================
+    TRAVEL AGENCY  -  Booking Confirmation
+             BOOKING ID : BK23824
+================================================
+  Name        : Refat Tasnim
+  Mobile      : 01401609554
+  Email       : refat@gmail.com
+  Address     : Mirpur, Dhaka
+------------------------------------------------
+  Travel date : 13-12-2026
+  Destination : Cox Bazar
+  Vehicle     : Train (10 seats)
+  Hotel       : Sayeman Beach Resort
+  Rooms       : Double x 1, Family x 2
+------------------------------------------------
+  Train x 10 @ 800                     8000 BDT
+  Transport discount (10%)            - 800 BDT
+  Double room x 1 @ 3500               3500 BDT
+  Family room x 2 @ 5000              10000 BDT
+------------------------------------------------
+  TOTAL                               20700 BDT
+================================================
+  Booked on 05-12-2026 12:11 PM
+  Please show your Booking ID at check-in.
+================================================

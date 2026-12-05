@@ -1,0 +1,24 @@
+
+================================================
+    TRAVEL AGENCY  -  Booking Confirmation
+             BOOKING ID : BK36282
+================================================
+  Name        : Tasnim
+  Mobile      : 01903831805
+  Email       : tasnim@gmail.com
+  Address     : Selangor, Malaysia.
+------------------------------------------------
+  Travel date : 05-12-2026
+  Destination : Cox Bazar
+  Vehicle     : Bus (2 seats)
+  Hotel       : Sayeman Beach Resort
+  Rooms       : Double x 1
+------------------------------------------------
+  Bus x 2 @ 500                        1000 BDT
+  Double room x 1 @ 3500               3500 BDT
+------------------------------------------------
+  TOTAL                                4500 BDT
+================================================
+  Booked on 05-12-2026 10:52 AM
+  Please show your Booking ID at check-in.
+================================================

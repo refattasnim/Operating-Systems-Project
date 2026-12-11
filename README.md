@@ -262,7 +262,7 @@ Commas inside the address and rooms columns are saved as `;` so they do not brea
 
 - **Project Title:** Travel Agency Booking System
 - **Project Type:** Operating Systems Lab Project
-- **Course:** Operating Systems Lab (Course Code: 210)
+- **Course:** Operating Systems Lab (Course Code: CSE 210)
 - **Department:** Computer Science and Engineering
 - **Institution:** Bangladesh University of Business and Technology (BUBT)
 

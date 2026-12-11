@@ -2,7 +2,7 @@
 
 A terminal-based **Travel Agency Booking System** built with **Bash Shell Scripting** as an Operating Systems Lab project. Users can book travel packages (transport + hotel rooms), check live availability, get a receipt and printable voucher, and look up old bookings by a unique Booking ID.
 
-> **Operating Systems Lab Project** · Course Code: 210
+> **Operating Systems Lab Project** · Course Code: CSE 210
 > Department of Computer Science and Engineering, Bangladesh University of Business and Technology (BUBT)
 
 | | |
